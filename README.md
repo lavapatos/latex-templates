@@ -7,6 +7,7 @@ Colección de templates LaTeX para la comunidad universitaria.
 
 | Nombre | Curso | Autor | Tipo | Agregado | Enlace |
 |--------|-------|-------|------|----------|--------|
+| Template AFIC Edicson | ayudantias-fic | Edicson Solar Salinas | presentation | 2026-09-22 | [Ver](misc/ayudantias-fic/templates/template-afic-edicson) |
 | template-afic-generico | ayudantias-fic | Edicson Solar Salinas | presentation | 2026-09-22 | [Ver](misc/ayudantias-fic/templates/template-afic-generico) |
 | template-afic-guia-generico | ayudantias-fic | Fernando Cabrera Legue | guia-apoyo | 2026-10-29 | [Ver](misc/ayudantias-fic/templates/template-afic-guia-generico) |
 | template-afic-huaso | ayudantias-fic | Edicson Solar Salinas | presentation | 2026-09-22 | [Ver](misc/ayudantias-fic/templates/template-afic-huaso) |
